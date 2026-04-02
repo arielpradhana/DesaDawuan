@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desa Dawuan – Kec. Suboh, Kab. Situbondo – Jawa Timur</title>
+  <meta name="description" content="Website resmi Desa Dawuan, Kecamatan Suboh, Kabupaten Situbondo, Jawa Timur.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">🌾</div>
+    <div class="nav-logo-text">
+      <div class="village">Desa Dawuan</div>
+      <div class="tagline">Kec. Suboh • Kab. Situbondo • Jawa Timur</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#beranda">Beranda</a></li>
+    <li><a href="#kampung">3 Kampung</a></li>
+    <li><a href="#sda">Sistem SDA</a></li>
+    <li><a href="#ekonomi">Pasar Desa</a></li>
+    <li><a href="#wisata">Wisata</a></li>
+    <li><a href="#layanan" class="nav-cta">Layanan</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="#beranda" onclick="closeMobile()">Beranda</a>
+  <a href="#kampung" onclick="closeMobile()">3 Kampung</a>
+  <a href="#sda" onclick="closeMobile()">Sistem SDA</a>
+  <a href="#ekonomi" onclick="closeMobile()">Pasar Desa</a>
+  <a href="#wisata" onclick="closeMobile()">Wisata</a>
+  <a href="#layanan" onclick="closeMobile()">Layanan</a>
+</div>
+
+<section id="beranda" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🌿 Desa Dawuan — Kec. Suboh, Kab. Situbondo</div>
+    <h1 class="hero-title">Harmoni Alam,<br><span class="accent">Melimpah Padi,</span><br>Kokohnya Bebatuan.</h1>
+    <p class="hero-subtitle">Tiga kampung, satu jiwa — Tegal Wangkal, Mojolangun, dan Dakon<br>berdiri kokoh di tepi sungai, dilimpahi sawah hijau sepanjang masa.</p>
+    <div class="hero-buttons">
+      <a href="#layanan" class="btn btn-primary">📋 Layanan Desa</a>
+      <a href="#sda" class="btn btn-secondary">🌊 Status Bendungan</a>
+      <a href="#wisata" class="btn btn-river">🎣 Wisata Dawuan</a>
+    </div>
+    <div class="hero-quick">
+      <a href="#" class="quick-btn" onclick="openModal('sewa')"><span class="icon">🚜</span> Sewa Alat Pertanian</a>
+      <a href="#" class="quick-btn" onclick="openModal('pupuk')"><span class="icon">🌱</span> Cek Stok Pupuk</a>
+      <a href="#" class="quick-btn" onclick="openModal('izin')"><span class="icon">📄</span> Izin Pengambilan Material</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Gulir ke bawah</div>
+</section>
+
+<div class="komoditas-strip">
+  <div class="label">📊 Harga Komoditas Hari Ini</div>
+  <div class="komoditas-items">
+    <div class="komoditas-item">
+      <div class="komoditas-icon">🌾</div>
+      <div><div class="komoditas-name">Gabah Kering Panen</div><div class="komoditas-price">Rp 6.200 <small>/kg</small></div><div class="komoditas-change up">▲ +150 dari kemarin</div></div>
+    </div>
+    <div class="komoditas-item">
+      <div class="komoditas-icon">🌽</div>
+      <div><div class="komoditas-name">Jagung Pipil</div><div class="komoditas-price">Rp 5.100 <small>/kg</small></div><div class="komoditas-change down">▼ -50 dari kemarin</div></div>
+    </div>
+    <div class="komoditas-item">
+      <div class="komoditas-icon">🪨</div>
+      <div><div class="komoditas-name">Batu Belah</div><div class="komoditas-price">Rp 1.200.000 <small>/truk</small></div><div class="komoditas-change up">▲ stabil</div></div>
+    </div>
+    <div class="komoditas-item">
+      <div class="komoditas-icon">⛏️</div>
+      <div><div class="komoditas-name">Pasir Pasang</div><div class="komoditas-price">Rp 950.000 <small>/truk</small></div><div class="komoditas-change up">▲ +50.000</div></div>
+    </div>
+  </div>
+  <div class="komoditas-update" id="komoditas-time">🕐 Update: hari ini, 07.00 WIB</div>
+</div>
+
+<section id="kampung" class="kampung-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">🏘️ Wilayah Desa</div>
+      <h2 class="section-title">Tiga Kampung, Satu Desa</h2>
+      <p class="section-desc">Masing-masing kampung memiliki karakter dan keunggulan tersendiri yang saling melengkapi dalam kehidupan Desa Dawuan.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="kampung-grid reveal">
+
+      <div class="kampung-card">
+        <div class="kampung-visual">
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="sk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a8d5e2"/><stop offset="100%" stop-color="#c8ead4"/></linearGradient></defs>
+            <rect fill="url(#sk1)" width="400" height="220"/>
+            <rect fill="#3a7a42" x="0" y="100" width="400" height="120"/>
+            <rect fill="#4a9c55" x="0" y="105" width="400" height="10" rx="2"/>
+            <rect fill="#4a9c55" x="0" y="120" width="400" height="10" rx="2"/>
+            <rect fill="#4a9c55" x="0" y="135" width="400" height="10" rx="2"/>
+            <rect fill="#55aa62" x="0" y="150" width="400" height="10" rx="2"/>
+            <rect fill="#55aa62" x="0" y="165" width="400" height="10" rx="2"/>
+            <rect fill="#62bb70" x="0" y="180" width="400" height="10" rx="2"/>
+            <rect fill="#70cc80" x="0" y="195" width="400" height="10" rx="2"/>
+            <rect fill="#5ab0d0" x="0" y="97" width="400" height="6" rx="2"/>
+            <ellipse fill="#2d6a35" cx="350" cy="110" rx="120" ry="70"/>
+            <circle fill="#1e5c28" cx="280" cy="75" r="25"/><circle fill="#267030" cx="295" cy="60" r="20"/><rect fill="#603a20" x="288" y="85" width="8" height="20"/>
+            <circle fill="#1e5c28" cx="50" cy="85" r="22"/><circle fill="#267030" cx="62" cy="72" r="18"/><rect fill="#603a20" x="55" y="93" width="7" height="18"/>
+            <circle fill="#f0d060" cx="340" cy="40" r="28" opacity="0.8"/>
+            <rect fill="rgba(26,58,31,0.75)" x="12" y="12" width="185" height="52" rx="10"/>
+            <text font-family="Georgia" font-size="15" font-weight="bold" fill="white" x="22" y="30">Kp. Tegal Wangkal</text>
+            <text font-family="Arial" font-size="10" fill="#7ec68a" x="22" y="46">Sentra Pertanian Padi</text>
+            <text font-family="Arial" font-size="9" fill="#7ec68a" x="22" y="58">Air irigasi dari Bendungan Mojolangun</text>
+          </svg>
+        </div>
+        <div class="kampung-body">
+          <div class="kampung-num">01</div>
+          <div class="kampung-name">Tegal Wangkal</div>
+          <div class="kampung-subtitle">🌾 Sentra Pertanian</div>
+          <p class="kampung-desc">Lumbung pangan utama Desa Dawuan. Hamparan sawah luas mengandalkan irigasi teknis dari Bendungan Mojolangun — menghasilkan padi berkualitas tinggi, dipanen dua hingga tiga kali setahun.</p>
+          <div class="kampung-tags">
+            <span class="kampung-tag">💧 Irigasi Bendungan</span>
+            <span class="kampung-tag">🚜 Mekanisasi Pertanian</span>
+            <span class="kampung-tag">🌾 Padi Unggul</span>
+          </div>
+          <div class="kampung-stats">
+            <div class="kampung-stat"><div class="val">148 Ha</div><div class="key">Lahan Sawah</div></div>
+            <div class="kampung-stat"><div class="val">3x</div><div class="key">Panen/Tahun</div></div>
+            <div class="kampung-stat"><div class="val">6,2 ton</div><div class="key">GKP/Ha</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kampung-card">
+        <div class="kampung-visual">
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="sk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c8e8f8"/><stop offset="100%" stop-color="#a8d8e8"/></linearGradient></defs>
+            <rect fill="url(#sk2)" width="400" height="220"/>
+            <rect fill="#3a7a42" x="0" y="140" width="400" height="80"/>
+            <rect fill="#4a9c55" x="0" y="143" width="400" height="8" rx="2"/>
+            <rect fill="#55aa62" x="0" y="157" width="400" height="8" rx="2"/>
+            <rect fill="#62bb70" x="0" y="171" width="400" height="8" rx="2"/>
+            <rect fill="#70cc80" x="0" y="185" width="400" height="8" rx="2"/>
+            <rect fill="#80d990" x="0" y="199" width="400" height="8" rx="2"/>
+            <rect fill="#2a7aaa" x="0" y="130" width="400" height="14"/>
+            <rect fill="#3a90c0" x="0" y="130" width="400" height="6"/>
+            <rect fill="#6a6a6a" x="155" y="88" width="90" height="45" rx="3"/>
+            <rect fill="#888" x="160" y="83" width="80" height="12" rx="3"/>
+            <rect fill="#444" x="177" y="98" width="16" height="30" rx="2"/>
+            <rect fill="#444" x="207" y="98" width="16" height="30" rx="2"/>
+            <rect fill="#5ab0d0" x="177" y="104" width="16" height="24" rx="1" opacity="0.75"/>
+            <rect fill="#4a9acc" x="190" y="136" width="20" height="40" opacity="0.45"/>
+            <ellipse fill="#2d6a35" cx="60" cy="125" rx="90" ry="60"/>
+            <ellipse fill="#38824a" cx="340" cy="120" rx="100" ry="65"/>
+            <circle fill="#1e5c28" cx="50" cy="85" r="26"/><circle fill="#267030" cx="65" cy="70" r="20"/><rect fill="#603a20" x="57" y="103" width="8" height="24"/>
+            <circle fill="#1e5c28" cx="355" cy="82" r="28"/><circle fill="#267030" cx="370" cy="66" r="22"/><rect fill="#603a20" x="362" y="100" width="8" height="25"/>
+            <rect fill="rgba(42,107,138,0.88)" x="12" y="12" width="178" height="60" rx="10"/>
+            <text font-family="Georgia" font-size="15" font-weight="bold" fill="white" x="22" y="30">Kp. Mojolangun</text>
+            <text font-family="Arial" font-size="10" fill="#a8d8f8" x="22" y="46">Bendungan Dawuan</text>
+            <text font-family="Arial" font-size="9" fill="#a8d8f8" x="22" y="60">Pengairan seluruh sawah desa</text>
+          </svg>
+        </div>
+        <div class="kampung-body">
+          <div class="kampung-num">02</div>
+          <div class="kampung-name">Mojolangun</div>
+          <div class="kampung-subtitle">💧 Pusat Bendungan & Irigasi Desa</div>
+          <p class="kampung-desc">Kampung strategis tempat berdirinya Bendungan Dawuan — jantung pengairan seluruh persawahan desa. Sungai yang mengalir melalui Mojolangun mengairi ratusan hektar sawah Tegal Wangkal, Mojolangun, dan Dakon, menjamin panen sepanjang tahun.</p>
+          <div class="kampung-tags">
+            <span class="kampung-tag">💧 Bendungan Dawuan</span>
+            <span class="kampung-tag">🌾 Irigasi Seluruh Desa</span>
+            <span class="kampung-tag">🏛️ Balai Desa</span>
+            <span class="kampung-tag">🛒 Pasar Mingguan</span>
+          </div>
+          <div class="kampung-stats">
+            <div class="kampung-stat"><div class="val">4 pintu</div><div class="key">Air Bendungan</div></div>
+            <div class="kampung-stat"><div class="val">320+ Ha</div><div class="key">Sawah Terairi</div></div>
+            <div class="kampung-stat"><div class="val">42 UMKM</div><div class="key">Aktif</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kampung-card">
+        <div class="kampung-visual">
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c8e6f0"/><stop offset="100%" stop-color="#a8d8e8"/></linearGradient></defs>
+            <rect fill="url(#sk3)" width="400" height="220"/>
+            <rect fill="#4a8842" x="0" y="100" width="400" height="40"/>
+            <rect fill="#2a6b8a" x="0" y="140" width="400" height="80"/>
+            <rect fill="#3a8aaa" x="0" y="140" width="400" height="20"/>
+            <rect fill="#5ab0d0" x="50" y="155" width="80" height="6" rx="3" opacity="0.5"/>
+            <rect fill="#5ab0d0" x="200" y="165" width="120" height="5" rx="2" opacity="0.4"/>
+            <rect fill="#5ab0d0" x="300" y="155" width="70" height="6" rx="3" opacity="0.5"/>
+            <ellipse fill="#888" cx="100" cy="148" rx="20" ry="10"/>
+            <ellipse fill="#999" cx="280" cy="152" rx="18" ry="9"/>
+            <ellipse fill="#888" cx="190" cy="145" rx="15" ry="8"/>
+            <rect fill="#267830" x="20" y="50" width="5" height="70"/>
+            <rect fill="#2d8838" x="30" y="40" width="4" height="80"/>
+            <rect fill="#267830" x="40" y="55" width="5" height="65"/>
+            <circle fill="#1e5c28" cx="320" cy="75" r="32"/><circle fill="#267030" cx="340" cy="58" r="25"/><rect fill="#603a20" x="330" y="95" width="10" height="20"/>
+            <circle fill="#c4956a" cx="180" cy="108" r="10"/>
+            <rect fill="#5a8a40" x="176" y="118" width="8" height="18"/>
+            <line x1="184" y1="116" x2="210" y2="90" stroke="#603a20" stroke-width="2"/>
+            <line x1="210" y1="90" x2="215" y2="145" stroke="#aaa" stroke-width="1" stroke-dasharray="3"/>
+            <rect fill="rgba(42,107,138,0.85)" x="12" y="12" width="178" height="52" rx="10"/>
+            <text font-family="Georgia" font-size="16" font-weight="bold" fill="white" x="22" y="32">Kp. Dakon</text>
+            <text font-family="Arial" font-size="10" fill="#a8d8e8" x="22" y="48">Tepian Sungai &amp; Tambang</text>
+            <text font-family="Arial" font-size="9" fill="#a8d8e8" x="22" y="60">Hilir Bendungan Mojolangun</text>
+          </svg>
+        </div>
+        <div class="kampung-body">
+          <div class="kampung-num">03</div>
+          <div class="kampung-name">Dakon</div>
+          <div class="kampung-subtitle">🌊 Tepian Sungai Bersejarah</div>
+          <p class="kampung-desc">Nama "Dakon" berasal dari tradisi permainan batu sungai leluhur di tepian. Berada di hilir Bendungan Mojolangun — aliran sungainya yang stabil menjadi sumber pasir dan batu utama sekaligus destinasi memancing andalan.</p>
+          <div class="kampung-tags">
+            <span class="kampung-tag">🌊 Hilir Bendungan</span>
+            <span class="kampung-tag">⛏️ Tambang Legal</span>
+            <span class="kampung-tag">🎣 Spot Mancing</span>
+          </div>
+          <div class="kampung-stats">
+            <div class="kampung-stat"><div class="val">2.4 km</div><div class="key">Panjang Sungai</div></div>
+            <div class="kampung-stat"><div class="val">8 zona</div><div class="key">Tambang Legal</div></div>
+            <div class="kampung-stat"><div class="val">~1.700</div><div class="key">Jiwa</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="sda" class="sda-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">🌊 Sistem Manajemen SDA</div>
+      <h2 class="section-title">Dashboard Sumber Daya Alam</h2>
+      <p class="section-desc">Informasi real-time debit Bendungan Mojolangun, jadwal pertanian, dan manajemen material sungai untuk seluruh warga Desa Dawuan.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="sda-grid reveal">
+
+      <div class="sda-card">
+        <div class="sda-card-header">
+          <div class="sda-icon blue">🌊</div>
+          <div>
+            <div class="sda-card-title">Debit Bendungan Mojolangun</div>
+            <div class="sda-card-subtitle">Mengairi sawah Tegal Wangkal, Mojolangun &amp; Dakon</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:1rem; margin-bottom:1.5rem; flex-wrap:wrap; align-items:center;">
+          <span class="status-badge aman">AMAN</span>
+          <span style="color:rgba(255,255,255,0.6); font-size:0.8rem;">Pintu Air: 2 dari 4 BUKA</span>
+        </div>
+        <div class="debit-meter">
+          <div class="debit-label"><span class="name">Saluran Utama (Primer)</span><span class="value">72%</span></div>
+          <div class="debit-bar"><div class="debit-fill safe" style="width:72%"></div></div>
+          <div class="debit-status">Normal — Cukup mengairi seluruh lahan sawah desa</div>
+        </div>
+        <div class="debit-meter">
+          <div class="debit-label"><span class="name">Saluran ke Tegal Wangkal</span><span class="value">68%</span></div>
+          <div class="debit-bar"><div class="debit-fill safe" style="width:68%"></div></div>
+          <div class="debit-status">Normal — Sawah Tegal Wangkal tercukupi</div>
+        </div>
+        <div class="debit-meter">
+          <div class="debit-label"><span class="name">Saluran ke Mojolangun</span><span class="value">75%</span></div>
+          <div class="debit-bar"><div class="debit-fill safe" style="width:75%"></div></div>
+          <div class="debit-status">Normal — Sawah Mojolangun tercukupi</div>
+        </div>
+        <div class="debit-meter">
+          <div class="debit-label"><span class="name">Ketinggian Sungai Dakon</span><span class="value">1.8 m</span></div>
+          <div class="debit-bar"><div class="debit-fill safe" style="width:36%"></div></div>
+          <div class="debit-status">Normal (Siaga: &gt;2.5m — Bahaya: &gt;3.5m)</div>
+        </div>
+      </div>
+
+      <div class="sda-card">
+        <div class="sda-card-header">
+          <div class="sda-icon green">🌾</div>
+          <div>
+            <div class="sda-card-title">Dashboard Pertanian</div>
+            <div class="sda-card-subtitle">Jadwal giling &amp; informasi bantuan subsidi</div>
+          </div>
+        </div>
+        <p style="color:rgba(255,255,255,0.5); font-size:0.78rem; margin-bottom:1rem; letter-spacing:1px; text-transform:uppercase;">Jadwal Giling Padi Desa</p>
+        <table class="jadwal-table">
+          <thead><tr><th>Tanggal</th><th>Kelompok</th><th>Volume</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>2 Apr 2025</td><td>Poktan Maju Bersama</td><td>12 ton</td><td><span class="status-badge aman">Selesai</span></td></tr>
+            <tr><td>4 Apr 2025</td><td>Poktan Subur Makmur</td><td>8 ton</td><td><span class="status-badge aman">Antri</span></td></tr>
+            <tr><td>6 Apr 2025</td><td>Poktan Sido Mulyo</td><td>15 ton</td><td><span class="status-badge siaga">Terjadwal</span></td></tr>
+            <tr><td>9 Apr 2025</td><td>Poktan Harapan Jaya</td><td>10 ton</td><td><span class="status-badge siaga">Terjadwal</span></td></tr>
+          </tbody>
+        </table>
+        <div class="bantuan-box">
+          <div class="title">🌱 Info Bantuan Bibit &amp; Pupuk Subsidi</div>
+          <p>• Pupuk Urea Subsidi: <strong style="color:white">Stok 2.400 kg</strong> — Tersedia<br>
+             • Pupuk NPK Subsidi: <strong style="color:white">Stok 1.800 kg</strong> — Tersedia<br>
+             • Bibit Inpari 32: <strong style="color:white">500 kg</strong> — Terbatas<br>
+             • Pengajuan: Hubungi PPL Desa (Pak Suparno)</p>
+        </div>
+      </div>
+
+      <div class="sda-card sda-full">
+        <div class="sda-card-header">
+          <div class="sda-icon earth">⛏️</div>
+          <div>
+            <div class="sda-card-title">Manajemen Material Sungai Dakon</div>
+            <div class="sda-card-subtitle">Zona penambangan legal — sungai dikelola dari Bendungan Mojolangun demi kelestarian ekosistem</div>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;">
+          <div>
+            <p style="color:rgba(255,255,255,0.5); font-size:0.78rem; margin-bottom:1rem; letter-spacing:1px; text-transform:uppercase;">Status Zona Penambangan</p>
+            <div class="zona-item"><div class="zona-dot legal"></div><div class="zona-info"><div class="zona-name">Zona A — Hulu Dakon (800m)</div><div class="zona-desc">Pasir pasang &amp; batu kali, kedalaman maks 2m</div></div><span class="zona-status legal">Aktif</span></div>
+            <div class="zona-item"><div class="zona-dot legal"></div><div class="zona-info"><div class="zona-name">Zona B — Tengah Dakon (600m)</div><div class="zona-desc">Pasir halus, kapasitas 3 truk/hari</div></div><span class="zona-status legal">Aktif</span></div>
+            <div class="zona-item"><div class="zona-dot terbatas"></div><div class="zona-info"><div class="zona-name">Zona C — Dekat Jembatan (400m)</div><div class="zona-desc">Hanya batu belah, jam operasi terbatas</div></div><span class="zona-status terbatas">Terbatas</span></div>
+            <div class="zona-item"><div class="zona-dot larangan"></div><div class="zona-info"><div class="zona-name">Zona D — Area Konservasi (1.2km)</div><div class="zona-desc">Dilindungi — habitat ikan endemik lokal</div></div><span class="zona-status larangan">Dilarang</span></div>
+          </div>
+          <div>
+            <p style="color:rgba(255,255,255,0.5); font-size:0.78rem; margin-bottom:1rem; letter-spacing:1px; text-transform:uppercase;">Kuota Harian Hari Ini</p>
+            <div class="sda-stats-grid">
+              <div class="sda-stat-box"><div class="val green">14</div><div class="key">Truk Pasir Keluar</div></div>
+              <div class="sda-stat-box"><div class="val earth">8</div><div class="key">Truk Batu Keluar</div></div>
+              <div class="sda-stat-box"><div class="val gold">6</div><div class="key">Sisa Kuota Pasir</div></div>
+              <div class="sda-stat-box"><div class="val gold">12</div><div class="key">Sisa Kuota Batu</div></div>
+            </div>
+            <div class="prosedur-box" style="margin-top:1rem;">
+              <div class="title">📋 Prosedur Pengambilan Material</div>
+              <p>1. Ajukan izin online (menu Layanan)<br>2. Bayar retribusi di kantor desa<br>3. Ambil surat jalan resmi<br>4. Operasi hanya 06.00–17.00 WIB</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="ekonomi" class="ekonomi-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">🛒 Pasar Desa</div>
+      <h2 class="section-title">Ekonomi Rakyat Dawuan</h2>
+      <p class="section-desc">Jual beli hasil bumi dan material langsung dari sumber — mendukung ekonomi warga lokal tanpa perantara.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="ekonomi-tabs">
+      <button class="tab-btn active" onclick="switchTab('material', this)">🪨 Batu &amp; Pasir</button>
+      <button class="tab-btn" onclick="switchTab('bumi', this)">🌾 Hasil Bumi</button>
+      <button class="tab-btn" onclick="switchTab('tukang', this)">👷 Direktori Tukang</button>
+    </div>
+
+    <div class="tab-content active" id="tab-material">
+      <div class="product-grid reveal">
+        <div class="product-card"><div class="product-img batu"><div class="product-badge">TERLARIS</div>🪨</div><div class="product-body"><div class="product-name">Batu Belah Sungai</div><div class="product-origin">📍 Zona A, Kp. Dakon</div><div class="product-price">Rp 1.200.000 <span>/ truk (±5m³)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+        <div class="product-card"><div class="product-img pasir">⛏️</div><div class="product-body"><div class="product-name">Pasir Pasang Halus</div><div class="product-origin">📍 Zona B, Kp. Dakon</div><div class="product-price">Rp 950.000 <span>/ truk (±4m³)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+        <div class="product-card"><div class="product-img batu">🏔️</div><div class="product-body"><div class="product-name">Batu Kali Besar</div><div class="product-origin">📍 Zona A, Kp. Dakon</div><div class="product-price">Rp 1.500.000 <span>/ truk (±5m³)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+        <div class="product-card"><div class="product-img pasir">🏖️</div><div class="product-body"><div class="product-name">Pasir Urug Kasar</div><div class="product-origin">📍 Zona B, Kp. Dakon</div><div class="product-price">Rp 750.000 <span>/ truk (±5m³)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-bumi">
+      <div class="product-grid reveal">
+        <div class="product-card"><div class="product-img beras"><div class="product-badge">ORGANIK</div>🌾</div><div class="product-body"><div class="product-name">Beras Organik Dawuan</div><div class="product-origin">📍 Kp. Tegal Wangkal</div><div class="product-price">Rp 14.500 <span>/ kg (min. 25kg)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+        <div class="product-card"><div class="product-img palawija">🌽</div><div class="product-body"><div class="product-name">Jagung Manis Segar</div><div class="product-origin">📍 Kp. Tegal Wangkal</div><div class="product-price">Rp 5.000 <span>/ kg (min. 50kg)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+        <div class="product-card"><div class="product-img beras">🌿</div><div class="product-body"><div class="product-name">Beras Merah Premium</div><div class="product-origin">📍 Kp. Tegal Wangkal</div><div class="product-price">Rp 18.000 <span>/ kg (min. 10kg)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+        <div class="product-card"><div class="product-img palawija">🥜</div><div class="product-body"><div class="product-name">Kedelai Lokal</div><div class="product-origin">📍 Kp. Mojolangun</div><div class="product-price">Rp 12.000 <span>/ kg (min. 20kg)</span></div><button class="product-btn" onclick="openModal('order')">Pesan Sekarang</button></div></div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-tukang">
+      <div class="tukang-grid reveal">
+        <div class="tukang-card"><div class="tukang-avatar">👷</div><div><div class="tukang-name">Pak Suryanto</div><div class="tukang-skill">Kuli Pasir &amp; Batu — 15 thn pengalaman</div><div class="tukang-rating">★★★★★ <span>(42 ulasan)</span></div><div class="tukang-phone">📞 0812-3456-7890</div></div></div>
+        <div class="tukang-card"><div class="tukang-avatar">🔧</div><div><div class="tukang-name">Pak Bambang W.</div><div class="tukang-skill">Tukang Batu &amp; Konstruksi — 20 thn pengalaman</div><div class="tukang-rating">★★★★★ <span>(67 ulasan)</span></div><div class="tukang-phone">📞 0813-2345-6789</div></div></div>
+        <div class="tukang-card"><div class="tukang-avatar">🚛</div><div><div class="tukang-name">Pak Eko Santoso</div><div class="tukang-skill">Operator Truk Material — 10 thn pengalaman</div><div class="tukang-rating">★★★★☆ <span>(28 ulasan)</span></div><div class="tukang-phone">📞 0856-7890-1234</div></div></div>
+        <div class="tukang-card"><div class="tukang-avatar">⚒️</div><div><div class="tukang-name">Pak Slamet R.</div><div class="tukang-skill">Penambang &amp; Kuli Batu — 12 thn pengalaman</div><div class="tukang-rating">★★★★★ <span>(35 ulasan)</span></div><div class="tukang-phone">📞 0817-6543-2109</div></div></div>
+        <div class="tukang-card"><div class="tukang-avatar">🌾</div><div><div class="tukang-name">Pak Misdi</div><div class="tukang-skill">Buruh Tani &amp; Panen — 25 thn pengalaman</div><div class="tukang-rating">★★★★★ <span>(80 ulasan)</span></div><div class="tukang-phone">📞 0858-9012-3456</div></div></div>
+        <div class="tukang-card"><div class="tukang-avatar">🏗️</div><div><div class="tukang-name">Tim UD. Dakon Maju</div><div class="tukang-skill">Tim konstruksi lengkap — 8 orang berpengalaman</div><div class="tukang-rating">★★★★★ <span>(112 ulasan)</span></div><div class="tukang-phone">📞 0821-0987-6543</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="wisata" class="wisata-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">🌄 Potensi Wisata</div>
+      <h2 class="section-title">Waterfront &amp; Greenery Dawuan</h2>
+      <p class="section-desc">Nikmati keindahan alam Desa Dawuan — dari megahnya Bendungan Mojolangun hingga hamparan sawah hijau dan sungai jernih Kp. Dakon.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="wisata-grid reveal">
+      <div class="wisata-card">
+        <div class="wisata-img bendungan">🌅</div>
+        <div class="wisata-body">
+          <div class="wisata-category">Destinasi Utama</div>
+          <div class="wisata-name">Bendungan Mojolangun — Sore Hari</div>
+          <p class="wisata-desc">Golden hour di Bendungan Mojolangun menghadirkan pemandangan matahari terbenam yang memukau. Dari sini Anda bisa menyaksikan langsung aliran sungai yang mengairi seluruh persawahan Desa Dawuan — sebuah pemandangan yang menggabungkan keindahan alam dan kearifan irigasi lokal.</p>
+          <div class="wisata-info">
+            <div class="wisata-info-item">🕐 06.00–18.00 WIB</div>
+            <div class="wisata-info-item">📍 Kp. Mojolangun</div>
+            <div class="wisata-info-item">💰 Gratis</div>
+          </div>
+        </div>
+      </div>
+      <div class="wisata-card">
+        <div class="wisata-img sawah">🌾</div>
+        <div class="wisata-body">
+          <div class="wisata-category">Wisata Edukasi</div>
+          <div class="wisata-name">Agrowisata Sawah Dawuan</div>
+          <p class="wisata-desc">Paket edukasi bertani untuk rombongan sekolah dan komunitas. Pengunjung diajak melihat sistem irigasi dari Bendungan Mojolangun, merasakan tanam padi di Tegal Wangkal, hingga panen dan penggilingan padi secara tradisional.</p>
+          <div class="wisata-info">
+            <div class="wisata-info-item">👥 Min. 15 orang</div>
+            <div class="wisata-info-item">📍 Tegal Wangkal</div>
+            <div class="wisata-info-item">💰 Rp 35.000/org</div>
+          </div>
+        </div>
+      </div>
+      <div class="wisata-card">
+        <div class="wisata-img sungai">🎣</div>
+        <div class="wisata-body">
+          <div class="wisata-category">Rekreasi &amp; Sport</div>
+          <div class="wisata-name">Area Memancing Sungai Dakon</div>
+          <p class="wisata-desc">Sungai di Kp. Dakon kaya ikan air tawar — nila, lele, dan gabus berukuran besar. Aliran air yang stabil dari Bendungan Mojolangun menjaga ekosistem sungai tetap sehat. Tersedia 5 titik resmi memancing yang aman dan nyaman.</p>
+          <div class="wisata-info">
+            <div class="wisata-info-item">🎣 5 titik resmi</div>
+            <div class="wisata-info-item">📍 Kp. Dakon</div>
+            <div class="wisata-info-item">💰 Rp 15.000/hari</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="#" class="btn btn-primary" onclick="openModal('wisata')">📅 Reservasi Wisata Edukasi</a>
+    </div>
+  </div>
+</section>
+
+<section id="layanan" class="layanan-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">📋 Layanan Mandiri</div>
+      <h2 class="section-title">Layanan Administrasi Desa</h2>
+      <p class="section-desc">Urus keperluan administrasi desa secara mudah dan transparan — dari mana saja, kapan saja.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="layanan-grid reveal">
+      <div class="layanan-card" onclick="openModal('ktp')"><div class="layanan-icon green">📄</div><div class="layanan-name">Surat Pengantar Umum</div><p class="layanan-desc">Surat keterangan domisili, pengantar KTP, kartu keluarga, dan dokumen administrasi umum lainnya.</p><a class="layanan-link">Ajukan Online →</a></div>
+      <div class="layanan-card" onclick="openModal('surat-jalan')"><div class="layanan-icon earth">🚛</div><div class="layanan-name">Surat Jalan Angkutan</div><p class="layanan-desc">Surat pengantar resmi untuk sopir truk pengangkut pasir dan batu dari sungai Dakon. Proses cepat, legal, terdigitalisasi.</p><a class="layanan-link">Buat Surat Jalan →</a></div>
+      <div class="layanan-card" onclick="openModal('izin')"><div class="layanan-icon blue">🪨</div><div class="layanan-name">Izin Pengambilan Material</div><p class="layanan-desc">Pengajuan izin resmi pengambilan pasir dan batu dari sungai. Dapatkan nomor izin dan kuota resmi dari desa.</p><a class="layanan-link">Ajukan Izin →</a></div>
+      <div class="layanan-card" onclick="openModal('poktan')"><div class="layanan-icon green">🌾</div><div class="layanan-name">Pendaftaran Poktan</div><p class="layanan-desc">Daftar atau perbarui data anggota kelompok tani (Poktan) Anda untuk akses bantuan bibit, pupuk, dan program desa.</p><a class="layanan-link">Daftar / Update →</a></div>
+      <div class="layanan-card" onclick="openModal('sewa')"><div class="layanan-icon gold">🚜</div><div class="layanan-name">Sewa Alat Pertanian</div><p class="layanan-desc">Pesan traktor, mesin tanam, atau harvester (combine) milik desa. Booking jadwal online dengan harga terjangkau.</p><a class="layanan-link">Pesan Alat →</a></div>
+      <div class="layanan-card" onclick="openModal('pupuk')"><div class="layanan-icon green">🌱</div><div class="layanan-name">Cek &amp; Ambil Pupuk Subsidi</div><p class="layanan-desc">Cek ketersediaan pupuk bersubsidi secara real-time dan daftarkan diri untuk pengambilan sesuai jadwal yang ditentukan.</p><a class="layanan-link">Cek Stok &amp; Daftar →</a></div>
+    </div>
+    <div class="cta-box reveal">
+      <div class="icon">📞</div>
+      <h3>Butuh Bantuan Langsung?</h3>
+      <p>Kantor Desa Dawuan buka Senin–Jumat, 08.00–15.00 WIB<br>Jl. Raya Dawuan, Kec. Suboh, Kab. Situbondo</p>
+      <div class="cta-buttons">
+        <a href="tel:08xx" class="btn btn-primary btn-gold-sm">📞 Telepon Kantor Desa</a>
+        <a href="#" class="btn btn-outline-green">💬 Chat WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="village-name">🌾 Desa Dawuan</div>
+        <div class="village-tagline">Harmoni Alam • Melimpah Padi • Kokohnya Bebatuan</div>
+        <p class="about">Desa Dawuan terletak di Kecamatan Suboh, Kabupaten Situbondo, Jawa Timur. Terdiri dari tiga kampung — Tegal Wangkal, Mojolangun, dan Dakon — yang bersatu di antara hamparan sawah subur dan aliran sungai yang bersumber dari Bendungan Mojolangun. Kami berkomitmen pada transparansi dan pelayanan terbaik untuk warga.</p>
+        <div class="footer-social">
+          <a class="social-btn" title="Facebook">📘</a>
+          <a class="social-btn" title="Instagram">📸</a>
+          <a class="social-btn" title="YouTube">▶️</a>
+          <a class="social-btn" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#kampung">Profil 3 Kampung</a></li>
+          <li><a href="#sda">Sistem SDA</a></li>
+          <li><a href="#ekonomi">Pasar Desa</a></li>
+          <li><a href="#wisata">Wisata Dawuan</a></li>
+          <li><a href="#layanan">Layanan Administrasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan Cepat</h4>
+        <ul>
+          <li><a href="#" onclick="openModal('sewa')">Sewa Alat Tani</a></li>
+          <li><a href="#" onclick="openModal('pupuk')">Cek Stok Pupuk</a></li>
+          <li><a href="#" onclick="openModal('izin')">Izin Material</a></li>
+          <li><a href="#" onclick="openModal('surat-jalan')">Surat Jalan Truk</a></li>
+          <li><a href="#" onclick="openModal('poktan')">Daftar Poktan</a></li>
+          <li><a href="#" onclick="openModal('order')">Pesan Material</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="#">📍 Jl. Raya Dawuan, Kec. Suboh</a></li>
+          <li><a href="#">🏙️ Kab. Situbondo, Jawa Timur</a></li>
+          <li><a href="#">🕐 Senin–Jumat 08.00–15.00</a></li>
+          <li><a href="#">📞 (0338) xxx-xxxx</a></li>
+          <li><a href="#">✉️ desa.dawuan@situbondokab.go.id</a></li>
+          <li><a href="#">🌐 www.desadawuan-suboh.id</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Desa Dawuan — Pemerintah Desa Dawuan, Kec. Suboh, Kab. Situbondo. Seluruh hak cipta dilindungi.</span>
+      <span>Dibangun dengan ❤️ untuk warga Desa Dawuan</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modal" onclick="closeModalOut(event)">
+  <div class="modal-box" id="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
